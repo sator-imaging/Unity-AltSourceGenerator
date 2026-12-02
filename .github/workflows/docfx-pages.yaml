@@ -43,6 +43,8 @@ jobs:
       # so you need to checkout manually prior to sator-imaging/docfx-pages.
       - name: Checkout
         uses: actions/checkout@v3
+        with:
+          persist-credentials: false
 
 
       # after checkout, you can checkout another repo, copy logo image or
